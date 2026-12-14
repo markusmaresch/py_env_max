@@ -1,4 +1,4 @@
-# 2026-12-14T21:13:33.523903+00:00
+# 2026-12-14T22:28:59.720472+00:00
 # Level 5
 pip install "altair>=6.2.2"
 pip check
@@ -9,6 +9,7 @@ pip install "google-genai>=2.14.0"
 pip check
 pip install "jupyter-events>=0.12.1"
 pip install "keyring>=25.7.0"
+pip install "kubernetes>=37.0.3"
 pip check
 pip install "langchain-core>=1.5.1"
 pip install "llama-index-legacy>=0.9.48.post4"
@@ -27,7 +28,5 @@ pip install "tokenizers>=0.22.2"
 pip install "torchmetrics>=1.9.0"
 pip install "torchvision>=0.28.0"
 pip install "typer-slim>=0.24.0"
-pip check
-pip install "yfinance>=1.5.2"
 pip check
 # Level 5

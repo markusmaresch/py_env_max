@@ -19,6 +19,7 @@ certifi
 chardet
 charset-normalizer
 click
+cloudpickle
 colorama
 comm
 condense-json
@@ -74,7 +75,6 @@ jeepney
 jh2
 jinxed
 jiter
-joblib
 json5
 jsonpath-python
 jsonpointer
@@ -82,6 +82,7 @@ jupyter-highlight-selected-word
 jupyterlab-pygments
 kiwisolver
 lark
+lazy-importer
 llvmlite
 lmdb
 lxml
@@ -89,6 +90,7 @@ markdown
 markupsafe
 mccabe
 mdurl
+meteorjson
 mistune
 mmh3
 monotonic
@@ -112,7 +114,6 @@ nvidia-cuda-runtime
 nvidia-cuda-runtime-cu12
 nvidia-cufile
 nvidia-cufile-cu12
-nvidia-curand
 nvidia-curand-cu12
 nvidia-cusparselt-cu12
 nvidia-cusparselt-cu13
@@ -161,7 +162,6 @@ pyjwt
 pylucidio
 pymage-size
 pymodbustcp
-pymupdf
 pyparsing
 pypdf
 pypika
@@ -261,6 +261,7 @@ griffecli
 grpcio
 h5py
 httpcore
+httpcore2
 httplib2
 id
 imageio
@@ -272,6 +273,7 @@ jaraco-classes
 jaraco-functools
 jedi
 jinja2
+joblib
 json-numpy
 jsonpatch
 jupyter-core
@@ -282,14 +284,13 @@ markdown-it-py
 marshmallow
 matplotlib-inline
 ml-dtypes
-nab-index
-nab-resolver
-nltk
+nab-markersets
 numba
 nvidia-cublas
 nvidia-cublas-cu12
 nvidia-cufft
 nvidia-cufft-cu12
+nvidia-curand
 nvidia-cusparse
 nvidia-cusparse-cu12
 omegaconf
@@ -309,6 +310,8 @@ prompt-toolkit
 proto-plus
 pyasn1-modules
 pydantic-core
+pymupdf
+pymupdf4llm
 pyright
 pytest
 python-dateutil
@@ -345,6 +348,7 @@ arrow
 azure-core
 clr-loader
 cryptography
+curl-cffi
 dataclasses-json
 flask
 gitpython
@@ -352,6 +356,7 @@ griffe
 grpc-google-iam-v1
 grpcio-status
 httpx
+httpx2
 hydra-core
 inflect
 intel-cmplr-lib-ur
@@ -363,8 +368,8 @@ jupyter-client
 jupyter-server-terminals
 kfp-server-api
 matplotlib
-nab-python
 niquests
+nltk
 nvidia-cudnn-cu12
 nvidia-cudnn-cu13
 nvidia-cusolver
@@ -375,6 +380,7 @@ pandas
 posthog
 pydantic
 pydeck
+pymupdf-layout
 pynacl
 pyowm
 pytest-cov
@@ -388,12 +394,12 @@ starlette
 tiktoken
 watchfiles
 xgboost
+aiohttp-retry
 albumentations
 anthropic
 argon2-cffi
 banks
 braincube-connector
-curl-cffi
 db-dtypes
 fastapi
 google-auth
@@ -403,7 +409,6 @@ ipykernel
 isoduration
 jax
 jsonschema
-kubernetes
 langsmith
 llama-cloud
 llama-index-instrumentation
@@ -415,7 +420,6 @@ openai
 openmeteo-requests
 opentelemetry-sdk
 pandas-datareader
-pipdeptree
 pydantic-settings
 pygithub
 pythonnet
@@ -424,6 +428,7 @@ secretstorage
 sqlite-migrate
 torch
 typer
+yfinance
 altair
 google-api-core
 google-auth-httplib2
@@ -431,6 +436,7 @@ google-auth-oauthlib
 google-genai
 jupyter-events
 keyring
+kubernetes
 langchain-core
 llama-index-legacy
 llama-index-workflows
@@ -445,7 +451,6 @@ tokenizers
 torchmetrics
 torchvision
 typer-slim
-yfinance
 azure-identity
 google-api-python-client
 google-cloud-artifact-registry

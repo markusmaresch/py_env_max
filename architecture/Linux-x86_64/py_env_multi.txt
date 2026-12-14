@@ -1,5 +1,6 @@
 aiohappyeyeballs
 aiohttp
+aiohttp-retry
 aiosignal
 aiosqlite
 albucore
@@ -41,6 +42,7 @@ charset-normalizer
 click
 click-default-group
 click-option-group
+cloudpickle
 clr-loader
 colorama
 coloredlogs
@@ -119,10 +121,12 @@ h11
 h5py
 hf-xet
 httpcore
+httpcore2
 httplib2
 httptools
 httpx
 httpx-sse
+httpx2
 huggingface-hub
 humanfriendly
 hydra-core
@@ -197,6 +201,7 @@ langgraph-prebuilt
 langgraph-sdk
 langsmith
 lark
+lazy-importer
 lazy-loader
 lightning
 lightning-utilities
@@ -236,6 +241,7 @@ matplotlib
 matplotlib-inline
 mccabe
 mdurl
+meteorjson
 mistralai
 mistune
 mkl
@@ -250,9 +256,7 @@ msal-extensions
 multidict
 multitasking
 mypy-extensions
-nab-index
-nab-python
-nab-resolver
+nab-markersets
 narwhals
 nbclient
 nbconvert
@@ -337,7 +341,6 @@ piconnect
 pillow
 pillow-heif
 pip
-pipdeptree
 platformdirs
 pluggy
 plyfile
@@ -372,6 +375,8 @@ pylucidio
 pymage-size
 pymodbustcp
 pymupdf
+pymupdf-layout
+pymupdf4llm
 pynacl
 pyowm
 pyparsing
