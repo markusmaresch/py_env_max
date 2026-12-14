@@ -20,7 +20,7 @@ arena-api                                   2.7.1              pypi_0           
 argon2-cffi                                 25.1.0             pypi_0              pypi
 argon2-cffi-bindings                        25.1.0             pypi_0              pypi
 arrow                                       1.4.0              pypi_0              pypi
-asgiref                                     3.12.1             pypi_0              pypi
+asgiref                                     3.8.1              pypi_0              pypi
 asttokens                                   3.0.2              pypi_0              pypi
 async-lru                                   2.3.0              pypi_0              pypi
 async-timeout                               5.0.1              pypi_0              pypi
@@ -76,6 +76,7 @@ docstring-parser                            0.18.0             pypi_0           
 docutils                                    0.23               pypi_0              pypi
 durationpy                                  0.10               pypi_0              pypi
 email-validator                             2.3.0              pypi_0              pypi
+et-xmlfile                                  2.0.0              pypi_0              pypi
 eval-type-backport                          0.4.0              pypi_0              pypi
 executing                                   2.2.1              pypi_0              pypi
 expat                                       2.7.1              h6a678d5_0
@@ -326,6 +327,7 @@ openinference-instrumentation               0.1.54             pypi_0           
 openinference-semantic-conventions          0.1.30             pypi_0              pypi
 openmeteo-requests                          1.7.5              pypi_0              pypi
 openmeteo-sdk                               1.27.2             pypi_0              pypi
+openpyxl                                    3.1.5              pypi_0              pypi
 openssl                                     3.0.18             hd6dcaed_0
 opentelemetry-api                           1.44.0             pypi_0              pypi
 opentelemetry-exporter-otlp-proto-common    1.44.0             pypi_0              pypi
@@ -340,6 +342,7 @@ ormsgpack                                   1.12.2             pypi_0           
 overrides                                   7.7.0              pypi_0              pypi
 packaging                                   26.2               pypi_0              pypi
 pandas                                      2.2.3              pypi_0              pypi
+pandas-datareader                           0.11.1             pypi_0              pypi
 pandas-gbq                                  0.35.0             pypi_0              pypi
 pandas-stubs                                3.0.3.260530       pypi_0              pypi
 pandocfilters                               1.5.1              pypi_0              pypi
@@ -351,7 +354,7 @@ pexpect                                     4.9.0              pypi_0           
 piconnect                                   0.12.4             pypi_0              pypi
 pillow                                      12.3.0             pypi_0              pypi
 pillow-heif                                 1.5.0              pypi_0              pypi
-pip                                         26.1.2             pypi_0              pypi
+pip                                         26.3.1             pypi_0              pypi
 pipdeptree                                  4.1.0              pypi_0              pypi
 platformdirs                                4.11.0             pypi_0              pypi
 pluggy                                      1.6.0              pypi_0              pypi

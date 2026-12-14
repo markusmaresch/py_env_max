@@ -69,6 +69,7 @@ docstring-parser
 docutils
 durationpy
 email-validator
+et-xmlfile
 eval-type-backport
 executing
 fastapi
@@ -309,6 +310,7 @@ openinference-instrumentation
 openinference-semantic-conventions
 openmeteo-requests
 openmeteo-sdk
+openpyxl
 opentelemetry-api
 opentelemetry-exporter-otlp-proto-common
 opentelemetry-exporter-otlp-proto-http
@@ -322,6 +324,7 @@ ormsgpack
 overrides
 packaging
 pandas
+pandas-datareader
 pandas-gbq
 pandas-stubs
 pandocfilters

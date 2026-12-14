@@ -1,4 +1,4 @@
-# 2026-07-27T21:31:12.284824+00:00
+# 2026-12-14T21:13:33.523903+00:00
 # Level 4
 pip install "albumentations>=2.0.8"
 pip install "anthropic>=0.120.0"
@@ -35,6 +35,7 @@ pip install "openai>=1.109.1"
 pip install "openmeteo-requests>=1.7.5"
 pip install "opentelemetry-sdk>=1.44.0"
 pip check
+pip install "pandas-datareader>=0.11.1"
 pip install "pipdeptree>=4.1.0"
 pip install "pydantic-settings>=2.14.2"
 pip install "pygithub>=2.9.1"

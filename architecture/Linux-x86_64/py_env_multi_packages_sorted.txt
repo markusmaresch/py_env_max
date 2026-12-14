@@ -37,6 +37,7 @@ dnspython
 docstring-parser
 docutils
 durationpy
+et-xmlfile
 eval-type-backport
 executing
 fastavro
@@ -297,6 +298,7 @@ opencv-contrib-python
 opencv-python
 opencv-python-headless
 openmeteo-sdk
+openpyxl
 opentelemetry-api
 opentelemetry-proto
 pandas-stubs
@@ -412,6 +414,7 @@ ollama
 openai
 openmeteo-requests
 opentelemetry-sdk
+pandas-datareader
 pipdeptree
 pydantic-settings
 pygithub

@@ -69,6 +69,7 @@ docstring_parser==0.18.0
 docutils==0.23
 durationpy==0.10
 email-validator==2.3.0
+et_xmlfile==2.0.0
 eval_type_backport==0.4.0
 executing==2.2.1
 fastapi==0.140.7
@@ -309,6 +310,7 @@ openinference-instrumentation==0.1.54
 openinference-semantic-conventions==0.1.30
 openmeteo_requests==1.7.5
 openmeteo_sdk==1.27.2
+openpyxl==3.1.5
 opentelemetry-api==1.44.0
 opentelemetry-exporter-otlp-proto-common==1.44.0
 opentelemetry-exporter-otlp-proto-http==1.44.0
@@ -322,6 +324,7 @@ ormsgpack==1.12.2
 overrides==7.7.0
 packaging==26.2
 pandas==2.2.3
+pandas-datareader==0.11.1
 pandas-gbq==0.35.0
 pandas-stubs==3.0.3.260530
 pandocfilters==1.5.1

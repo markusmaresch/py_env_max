@@ -1,4 +1,4 @@
-# 2026-07-27T21:31:12.284824+00:00
+# 2026-12-14T21:13:33.523903+00:00
 # Level 2
 pip install "aiosignal>=1.4.0"
 pip install "anyio>=4.14.2"
@@ -73,6 +73,7 @@ pip install "opencv-contrib-python>=5.0.0.93"
 pip install "opencv-python>=5.0.0.93"
 pip install "opencv-python-headless>=5.0.0.93"
 pip install "openmeteo-sdk>=1.27.2"
+pip install "openpyxl>=3.1.5"
 pip install "opentelemetry-api>=1.44.0"
 pip install "opentelemetry-proto>=1.44.0"
 pip check

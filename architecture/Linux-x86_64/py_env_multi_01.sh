@@ -1,4 +1,4 @@
-# 2026-07-27T21:31:12.284824+00:00
+# 2026-12-14T21:13:33.523903+00:00
 # Level 1
 pip install "aiohappyeyeballs>=2.7.1"
 pip install "aiosqlite>=0.22.1"
@@ -45,6 +45,7 @@ pip install "docstring-parser>=0.18.0"
 pip install "docutils>=0.23"
 pip install "durationpy>=0.10"
 pip check
+pip install "et-xmlfile>=2.0.0"
 pip install "eval-type-backport>=0.4.0"
 pip install "executing>=2.2.1"
 pip check
@@ -159,7 +160,7 @@ pip install "parso>=0.8.7"
 pip install "peewee>=4.2.6"
 pip install "persist-queue>=1.1.0"
 pip install "pillow>=12.3.0"
-pip install "pip>=26.1.2"
+pip install "pip>=26.3.1"
 pip install "platformdirs>=4.11.0"
 pip install "pluggy>=1.6.0"
 pip check
