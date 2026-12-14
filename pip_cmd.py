@@ -178,10 +178,12 @@ class PipCmd:
         cycles_tuples = sorted(cycles_packages, key=lambda xs: xs[1].key)
         if verbose:
             print('Cycles:')
-        for a, b, c in cycles_tuples:
+        for tup3 in cycles_tuples:
+            # a,b,c = tup3  # this does not work with pip >= 26.3.1 and older pipdeptree 2.35.1
+            a = tup3[0]
             cycles_strings.append(a.project_name)
-            if verbose:
-                print('  {} => {}'.format(a.project_name, b.project_name))
+            #if verbose:
+            #    print('  {} => {}'.format(a.project_name, b.project_name))
         # for
         return cycles_strings
 
