@@ -99,7 +99,7 @@ class PyEnvMax:
         env_default = self.get_environment_default()
         parser = argparse.ArgumentParser(prog='py_env_max',
                                          description='Maintain and maximize one python environment',
-                                         epilog='Maximize you python environment !')
+                                         epilog='Maximize your python environment !')
 
         parser.add_argument('-f', '--force', action='store_true', help='force creation/overwriting of files')
         parser.add_argument('-p', '--packages', action='store_true', help='packages to install')

@@ -154,9 +154,7 @@ Optional flags:
 - **Known Limitations & Technical Debt (see [`todo.txt`](todo.txt)):**
   - **Vendored `pipdeptree` drift:** [`pip_cmd.py`](pip_cmd.py) uses
     [`_vendor/pipdeptree_2_35_1`](_vendor/pipdeptree_2_35_1) (patched
-    in `get_cycles` for `pip >= 26.3.1`),
-    while [`_vendor/pipdeptree_4_1_0`](_vendor/pipdeptree_4_1_0) contains
-    a compiled `_rust.abi3.so` binary and is currently unused.
+    in `get_cycles` for `pip >= 26.3.1`)
   - **Stubbed CLI flags:** `-ri` (`--req_import`), `-yi` (`--yml_import`),
     and `-ye` (`--yml_export`) currently return `True` without performing actions.
   - **Transitive new dependencies in `upd_all`:** `upd_all` checks
