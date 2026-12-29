@@ -14,7 +14,7 @@ We expect many projects to use the same user global maximized python environment
 want .envs all over the place with almost similar contents that are all hard to maintain and sync
 
 Comment on PIP and UV. This was written prior to UV.
-The concept based on the pip resolver might be outdated and a better concept is saught.
+The concept based on the pip resolver might be outdated and a better concept is sought.
 
 ---
 
