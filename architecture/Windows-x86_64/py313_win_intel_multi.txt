@@ -38,9 +38,11 @@ beautifulsoup4
 bleach
 blessed
 blinker
+boolean-py
 braincube-connector
 brotli
 build
+cachecontrol
 cachetools
 certifi
 cffi
@@ -61,6 +63,7 @@ contourpy
 cryptography
 curl-cffi
 cycler
+cyclonedx-python-lib
 cython
 dataclasses-json
 datasets
@@ -81,6 +84,7 @@ docutils
 durationpy
 einops
 email-validator
+et-xmlfile
 eval-type-backport
 executing
 fastapi
@@ -232,6 +236,7 @@ langsmith
 lark
 lazy-loader
 librt
+license-expression
 lightgbm
 lightning
 lightning-utilities
@@ -265,6 +270,7 @@ mplfinance
 mpmath
 msal
 msal-extensions
+msgpack
 multidict
 multiprocess
 multitasking
@@ -308,6 +314,7 @@ openinference-instrumentation-openai
 openinference-semantic-conventions
 openmeteo-requests
 openmeteo-sdk
+openpyxl
 opentelemetry-api
 opentelemetry-exporter-gcp-trace
 opentelemetry-exporter-otlp
@@ -327,6 +334,7 @@ optype
 orjson
 ormsgpack
 overrides
+packageurl-python
 packaging
 pandas
 pandas-gbq
@@ -340,6 +348,9 @@ peewee
 persist-queue
 pillow
 pip
+pip-api
+pip-audit
+pip-requirements-parser
 pipdeptree
 platformdirs
 pluggy
@@ -355,6 +366,7 @@ protobuf
 psutil
 pure-eval
 puremagic
+py-serializable
 pyarrow
 pyasn1
 pyasn1-modules
@@ -435,6 +447,7 @@ smmap
 snakeviz
 sniffio
 socksio
+sortedcontainers
 soupsieve
 sqlalchemy
 sqlalchemy-spanner

@@ -1,4 +1,4 @@
-rem 2026-09-22T18:10:59.724243+00:00
+rem 2026-12-29T16:18:42.232939+00:00
 rem Level 4
 pip install "anthropic>=1.7.0"
 pip install "argon2-cffi>=25.1.0"
@@ -38,6 +38,7 @@ pip install "openmeteo-requests>=1.7.5"
 pip install "opentelemetry-instrumentation>=0.65b0"
 pip install "opentelemetry-sdk>=1.44.0"
 pip check
+pip install "pip-audit>=2.10.1"
 pip install "pydantic-settings>=2.15.0"
 pip install "pygithub>=2.10.0"
 pip install "pythonnet>=3.1.0"

@@ -1,4 +1,4 @@
-rem 2026-09-22T18:10:59.724243+00:00
+rem 2026-12-29T16:18:42.232939+00:00
 rem Level 3
 pip install "aiohttp>=3.14.3"
 pip install "alembic>=1.20.0"
@@ -7,10 +7,12 @@ pip install "arrow>=1.4.0"
 pip install "azure-core>=1.41.0"
 pip check
 pip install "blessed>=1.50.0"
+pip install "cachecontrol>=0.15.0"
 pip install "clr-loader>=0.3.1"
 pip install "coloredlogs>=15.0.1"
 pip install "cryptography>=50.0.1"
 pip install "curl-cffi>=0.16.3"
+pip install "cyclonedx-python-lib>=11.14.0"
 pip check
 pip install "dataclasses-json>=0.6.7"
 pip install "flask>=3.1.3"

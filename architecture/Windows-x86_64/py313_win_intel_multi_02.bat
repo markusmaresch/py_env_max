@@ -1,4 +1,4 @@
-rem 2026-09-22T18:10:59.724243+00:00
+rem 2026-12-29T16:18:42.232939+00:00
 rem Level 2
 pip install "aiosignal>=1.4.0"
 pip install "albucore>=0.2.18"
@@ -54,6 +54,7 @@ pip check
 pip install "kfp-pipeline-spec>=2.17.0"
 pip install "langchain-protocol>=0.0.19"
 pip install "lazy-loader>=0.6"
+pip install "license-expression>=30.4.4"
 pip install "lightning-utilities>=0.15.3"
 pip check
 pip install "mako>=1.4.1"
@@ -74,16 +75,21 @@ pip install "opencv-contrib-python>=5.0.0.93"
 pip install "opencv-python>=5.0.0.93"
 pip install "opencv-python-headless>=5.0.0.93"
 pip install "openmeteo-sdk>=1.28.0"
+pip install "openpyxl>=3.1.5"
 pip install "opentelemetry-api>=1.44.0"
 pip install "opentelemetry-proto>=1.44.0"
 pip check
 pip install "pandas-stubs>=3.0.5.260914"
 pip install "pdf2image>=1.17.0"
+pip install "pip-api>=0.0.35"
+pip install "pip-requirements-parser>=32.0.1"
 pip install "plyfile>=1.1.5"
 pip install "prompt-toolkit>=3.0.53"
 pip install "proto-plus>=1.28.4"
+pip install "py-serializable>=2.2.0"
 pip install "pyasn1-modules>=0.4.2"
 pip install "pydantic-core>=2.46.5"
+pip check
 pip install "pyright>=1.1.414"
 pip install "pytest>=9.1.1"
 pip install "python-dateutil>=2.9.0.post0"

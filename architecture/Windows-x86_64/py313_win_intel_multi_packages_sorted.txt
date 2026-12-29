@@ -17,6 +17,7 @@ backoff
 backports-tarfile
 bcrypt
 blinker
+boolean-py
 brotli
 cachetools
 certifi
@@ -41,6 +42,7 @@ docstring-parser
 docutils
 durationpy
 einops
+et-xmlfile
 eval-type-backport
 executing
 fastavro
@@ -97,6 +99,7 @@ mmh3
 monotonic
 more-itertools
 mpmath
+msgpack
 multidict
 multitasking
 mypy-extensions
@@ -118,6 +121,7 @@ optype
 orjson
 ormsgpack
 overrides
+packageurl-python
 packaging
 pandocfilters
 parameterized
@@ -182,6 +186,7 @@ six
 smmap
 sniffio
 socksio
+sortedcontainers
 soupsieve
 sqlite-fts4
 sqlparse
@@ -265,6 +270,7 @@ jupyter-core
 kfp-pipeline-spec
 langchain-protocol
 lazy-loader
+license-expression
 lightning-utilities
 mako
 markdown-it-py
@@ -282,13 +288,17 @@ opencv-contrib-python
 opencv-python
 opencv-python-headless
 openmeteo-sdk
+openpyxl
 opentelemetry-api
 opentelemetry-proto
 pandas-stubs
 pdf2image
+pip-api
+pip-requirements-parser
 plyfile
 prompt-toolkit
 proto-plus
+py-serializable
 pyasn1-modules
 pydantic-core
 pyright
@@ -329,10 +339,12 @@ argon2-cffi-bindings
 arrow
 azure-core
 blessed
+cachecontrol
 clr-loader
 coloredlogs
 cryptography
 curl-cffi
+cyclonedx-python-lib
 dataclasses-json
 flask
 gitpython
@@ -409,6 +421,7 @@ openai
 openmeteo-requests
 opentelemetry-instrumentation
 opentelemetry-sdk
+pip-audit
 pydantic-settings
 pygithub
 pythonnet
