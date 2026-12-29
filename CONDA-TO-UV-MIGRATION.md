@@ -212,3 +212,127 @@ Once verified across your scripts and PyCharm projects, remove the legacy Conda 
 ```powershell
 conda env remove -n py313_win_intel_multi
 ```
+
+---
+
+## Step 6: Useful Commands (Everyday Maintenance for Former `pip`/`Conda` Users)
+
+### The One Mental-Model Shift from `pip` and `Conda`
+
+In `pip` and `conda`, you mutated the live environment directly (`pip install X`), leaving no clean
+separation between packages you asked for and transitive sub-dependencies.
+
+With `uv` and your Hub folder (`OneDrive - Sappi\Dev\Current\py_env_uv_hub`):
+- **For changing packages:** `cd` into your Hub folder and use `uv add`, `uv remove`, and `uv sync`
+  (do **not** use `uv pip install` for permanent packages). `uv` updates `pyproject.toml` and
+  `uv.lock` first, then syncs `$env:UV_PROJECT_ENVIRONMENT` atomically—automatically removing
+  leftover transitive orphans.
+- **For read-only checks from anywhere:** `uv pip list` and `uv pip check` inspect your active
+  `VIRTUAL_ENV` from any directory.
+
+### Quick Translation Table (`pip` / `Conda` -> `uv`)
+
+| Old `pip` / `Conda` Habit | New `uv` Command (run changes in Hub folder) |
+| :--- | :--- |
+| `pip install <pkg>` / `conda install` | `uv add <pkg>` |
+| `pip uninstall <pkg>` (kept orphans) | `uv remove <pkg>` (also removes unused sub-deps) |
+| `pip install --dry-run <pkg>` | `uv add <pkg> --dry-run` (or `uv sync --dry-run`) |
+| `pip install -U <pkg>` | `uv lock --upgrade-package <pkg> ; uv sync` |
+| `conda update --all` / `py_env_max -ua` | `uv lock --upgrade ; uv sync` |
+| `conda list` / `pip list` | `uv pip list` (works from any folder) |
+| `pip list --outdated` | `uv tree --outdated --depth 1` |
+| `pip show <pkg>` / `pipdeptree -r` | `uv tree --package <pkg> --invert` |
+| `pip check` | `uv pip check` (works from any folder) |
+| `pip freeze > requirements.txt` | `uv export --no-hashes -o requirements.txt` |
+| `conda clean --all` / `pip cache purge` | `uv cache prune` (safe) or `uv cache clean` (all) |
+| `conda update python` | `uv python upgrade 3.13` |
+| `conda update -n base conda` | `uv self update` |
+
+### Everyday Maintenance Recipes
+
+#### 1. Add, Pin, or Remove Packages Cleanly (Run in Hub Folder)
+
+```powershell
+cd "$env:USERPROFILE\OneDrive - Sappi\Dev\Current\py_env_uv_hub"
+
+# Install a new package (solves whole graph, updates lockfile, installs wheels)
+uv add polars-lts-cpu
+
+# Add a package with a version bound
+uv add "protobuf<7.0"
+
+# Install a new local vendor wheel
+uv add "C:\path\to\vendor_sdk-1.2.0-py3-none-any.whl"
+
+# Remove a package AND automatically prune all its orphaned sub-dependencies
+uv remove polars-lts-cpu
+```
+
+#### 2. Upgrade Packages Safely & Roll Back Instantly (Run in Hub Folder)
+
+```powershell
+# Preview what a full environment upgrade would change without touching disk
+uv lock --upgrade --dry-run
+
+# Upgrade a single package (and only sub-dependencies needed for that upgrade)
+uv lock --upgrade-package langchain ; uv sync
+
+# Upgrade the entire 500-package environment safely in seconds
+uv lock --upgrade ; uv sync
+
+# Undo a bad upgrade in ~2 seconds (restores exact prior state via git + cache)
+git checkout -- pyproject.toml uv.lock ; uv sync
+```
+
+#### 3. Inspect Dependencies & Find Why a Version Is Held Back (Run in Hub Folder)
+
+```powershell
+# Show top-level packages and highlight which ones have newer releases on PyPI
+uv tree --outdated --depth 1
+
+# Answer "Why is protobuf installed, and which package caps its version?"
+uv tree --package protobuf --invert
+
+# Verify from ANY folder that no installed package has broken requirements
+uv pip check
+```
+
+#### 4. Repair Accidental Drift (If Someone Ran `pip install` Directly)
+
+If PyCharm or a script accidentally installed extra packages directly into `py313_uv_multi`, running
+`uv sync` inside the Hub folder immediately prunes unlisted packages and restores exact match with
+`uv.lock`:
+
+```powershell
+cd "$env:USERPROFILE\OneDrive - Sappi\Dev\Current\py_env_uv_hub"
+uv sync
+```
+
+#### 5. Test a Conflicting Package One-Off Without Polluting Your Global Env
+
+Need to run a legacy script requiring `numpy==1.26.4` or an experimental library without risking
+your global environment? Run it inside a disposable cached sandbox from any folder:
+
+```powershell
+# Runs in a temporary isolated env from uv's cache; global env stays untouched
+uv run --isolated --with "numpy==1.26.4" --with pandas legacy_script.py
+
+# Run a one-off CLI tool (like black or pyinstaller) without installing it
+uvx black --check my_script.py
+```
+
+#### 6. Monthly Housekeeping (`uv`, Python Patch Releases, Tools, and Disk Cache)
+
+```powershell
+# Update uv itself to the latest release
+uv self update
+
+# Upgrade Python 3.13 to the latest security patch (e.g., 3.13.x -> 3.13.y)
+uv python upgrade 3.13
+
+# Upgrade global standalone CLI tools installed via `uv tool install`
+uv tool upgrade --all
+
+# Remove unused cached wheels while keeping wheels linked by active environments
+uv cache prune
+```
